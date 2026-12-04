@@ -25,7 +25,7 @@ const COLUNAS: { titulo: string; links: Item[] }[] = [
   {
     titulo: "Para profissionais",
     links: [
-      { label: "O painel", href: ROTAS.profissionais },
+      { label: "O paiaaaaaaaaaaanel", href: ROTAS.profissionais },
       { label: "Planos por vaga", href: ROTAS.planosPro },
       { label: "Criar conta", href: PAINEL_CADASTRO_URL, externo: true },
       { label: "Entrar no painel", href: PAINEL_LOGIN_URL, externo: true },

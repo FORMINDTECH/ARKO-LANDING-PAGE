@@ -12,7 +12,7 @@ import { PAINEL_CADASTRO_URL, PAINEL_LOGIN_URL, ROTAS } from "@/lib/links";
 
 const NAV = [
   { label: "Para quem treina", href: ROTAS.app },
-  { label: "Para anais", href: ROTAS.profissionais },
+  { label: "Para profissionais", href: ROTAS.profissionais },
 ];
 
 /** O botão do cabeçalho muda conforme a página: cada uma tem a sua conversão. */
