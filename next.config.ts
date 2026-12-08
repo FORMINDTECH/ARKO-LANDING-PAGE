@@ -13,6 +13,7 @@ const ROTAS_DO_PAINEL = [
   "/cadastro",
   "/termos",
   "/privacidade",
+  "/excluir-conta",
   "/post/:path*",
   "/planos/:path*",
   "/profissional/:path*",
