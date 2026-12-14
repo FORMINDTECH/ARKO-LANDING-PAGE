@@ -97,7 +97,30 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="mt-12 flex flex-col gap-2 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
+          <p className="mt-12 text-xs leading-relaxed text-ink-muted">
+            Dados nutricionais: Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP; Tabela de
+            Composição Nutricional dos Alimentos Consumidos no Brasil, POF 2008-2009, IBGE; e{" "}
+            <a
+              href="https://world.openfoodfacts.org"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline transition-colors hover:text-ink"
+            >
+              Open Food Facts
+            </a>
+            , sob a{" "}
+            <a
+              href="https://opendatacommons.org/licenses/odbl/1-0/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline transition-colors hover:text-ink"
+            >
+              Open Database License (ODbL)
+            </a>
+            .
+          </p>
+
+          <div className="mt-6 flex flex-col gap-2 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-sm text-ink-muted">© {new Date().getFullYear()} ARKO. Todos os direitos reservados.</p>
             <p className="font-data text-xs uppercase tracking-[0.16em] text-ink-muted">Treino é foco.</p>
           </div>
